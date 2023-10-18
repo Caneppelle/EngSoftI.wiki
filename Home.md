@@ -3,12 +3,11 @@
 # ESCOLA POLITÉCNICA
 
 # Título: "Sistema Uber - SM"
-...
 
-## Equipe (Vinicius Caneppelle):
-...
+## Equipe (Vinicius Caneppelle)
 
-...
+
+
 
 Chapecó, 05 de Outubro de 2023
 Introdução
