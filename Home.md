@@ -28,7 +28,7 @@
 
 ## 1.1 Resumo do Projeto (Descrição textual)
 
-`- Descreve-se aqui o sistema a ser desenvolvido`
+**_ - Descreve-se aqui o sistema a ser desenvolvido` _**
 
 **1.1.1 Descrição textual.**
 
