@@ -10,6 +10,8 @@
 
 ### Chapecó, 05 de Outubro de 2023
 
+***
+
 # Introdução
 
 ## 1.1 Resumo do Projeto (Descrição textual)
