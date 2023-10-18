@@ -16,9 +16,7 @@
 
 ## 1.1 Resumo do Projeto (Descrição textual)
 
-\```diff
-- Descreve-se aqui o sistema a ser desenvolvido
-\```
+\```diff- Descreve-se aqui o sistema a ser desenvolvido\```
 
 **1.1.1 Descrição textual.**
 
