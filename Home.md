@@ -44,4 +44,4 @@ Além disso, os usuários têm a capacidade de entrar em contato com o suporte d
 
 O sistema Uber revolucionou a forma como vemos o transporte urbano, proporcionando uma alternativa conveniente e acessível aos métodos tradicionais de locomoção. Com sua combinação de tecnologia, flexibilidade e variedade de serviços, o Uber se estabeleceu como uma parte essencial da vida moderna em muitas cidades ao redor do mundo.
 
-# Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de sofware)
+# 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de sofware)
