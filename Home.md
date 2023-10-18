@@ -4,7 +4,7 @@
 
 # Título: "Sistema Uber - SM"
 
-## Equipe (engenheiro e desenvolvedores)
+## Equipe (engenheiro e desenvolvedores):
 
 **Vinicius Caneppelle**
 
