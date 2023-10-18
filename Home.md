@@ -97,22 +97,6 @@ Número de ordem	Requisito	Detalhes
 - Identificam-se aqui as principais funções que o produto desempenhará, descrevendo de forma sintética o objetivo de cada uma.
 ```
  
-No geral, o sistema deve fazer:
-
-*  R1.0 Obter o valor faturado no dia.
-*  R1.1 Melhorar a eficiência e a precisão do atendimento ao cliente e reduzir erros e agilizar o tempo de espera dos clientes.
-*  R1.2 Consultar o cardápio de lanches disponíveis, facilitar a escolha dos clientes e agilizar o processo de solicitação.
-*  R1.3 Realizar o pedido e efetuar o pagamento de maneira rápida e conveniente.
-*  R1.4 Otimizar a comunicação entre os atendentes, caixa, cozinheiro e cliente, garantindo que todas as etapas do processo sejam realizadas de forma eficiente e coordenada.
-*  R1.5 Integrar com a cozinha permitindo que o pedido seja enviado e preparado de maneira ágil, garantindo uma entrega rápida e eficiente ao cliente.
-*  R1.6 Permitir que o cliente acompanhe o status do pedido, desde o momento da solicitação até a entrega do lanche.
-*  R1.7 Obter informações de compra de materia prima para os lanches.
-*  R1.8 Proporcionar experiência de compra agradável e eficiente para os clientes.
-*  R1.9 Facilitar o gerenciamento interno do estabelecimento.
-*  R1.10 Controlar o consumo de matéria prima;
-*  R1.11 Conhecer o número de clientes atendidos;
-*  R1.12 Conhecer quantos e quais lanches e bebidas foram entregues.
-
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 ```diff
@@ -136,28 +120,22 @@ No geral, o sistema deve fazer:
                 Clientes:
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os usuários finais que acessam o sistema para fazer pedidos de lanches. Os clientes terão acesso a funcionalidades específicas do sistema, como visualizar o cardápio, fazer pedidos, acompanhar o status dos pedidos e fazer pagamentos. Os clientes podem usar o sistema com frequência variável, dependendo de sua preferência e necessidade de fazer pedidos de lanches. Podem variar em nível de instrução, desde usuários com nível básico, até usuários com nível de instrução mais elevado. Conhecimento básico sobre o processo de fazer pedidos de lanches, como selecionar itens, personalizar pedidos e acompanhar o status dos pedidos.
+                Os usuários finais que acessam o sistema para fazer o pedido do Uber. Os clientes terão acesso a funcionalidades específicas do sistema, como visualizar a rota, escolher entre Uber X ou Uber Black, acompanhar a localização do motorista e fazer pagamentos. Os clientes podem usar o sistema com frequência variável, dependendo de sua preferência e necessidade de carrona. Podem variar em nível de instrução, desde usuários com nível básico, até usuários com nível de instrução mais elevado. Conhecimento básico sobre o processo de pedir um Uber, como selecionar a localização do destino e acompanhar a localização do motorista.
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Atendentes/Cozinheiro/as
+                Motorista Uber
             </td>
             <td style="width: 25%; border: 2px solid black;">
-                Os funcionários responsáveis por receber os pedidos dos clientes e gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo de negócio de atendimento de pedidos de lanches e sejam proficientes em informática para realizar suas tarefas diárias.
+                Os motoristas são responsáveis por receber os pedidos dos clientes e gerenciar o processo informação e deslocamente até o cliente. Os motoristas terão acesso a funcionalidades adicionais, como confirmar pedidos e atualizar o status dos pedidos. Os motoristas usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente.
             </td>
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Caixa(Gerentes)
-            </td>
-            <td style="width: 25%; border: 2px solid black;">
-                Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio.  Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
-            </td>
-        </tr>
+      </tr>
     </tbody>
 </table>
-
 
 
 ## 1.8	Restrições (Lei Geral de proteção de dados, etc...)
@@ -182,121 +160,29 @@ No geral, o sistema deve fazer:
 ```
 
 ### 2.1.2	Requisitos para interfaces gráficas de usuário (mokups/wireframes)
-```diff
-- Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
-●	Um esboço do layout gráfico sugerido para a interface;
-●	Uma descrição dos relacionamentos com outras interfaces;
-●	Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface;
-●	Uma lista dos campos de dados da interface;
-●	Uma lista dos comandos da interface;
-●	BPM;
-```
+
 ## 2.2	Requisitos funcionais
 
 ### 2.2.1	Diagramas de casos de uso (Modelo UML de Casos de Uso)
 ```diff
 - Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
 ```
+<tbody style="width: 50%%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src= https://1drv.ms/i/s!AiUpAYBSLlMYlw_HgBVhzeHx_6mr?e=8ztRnD.png align=right
+             width="100"
+             height="100" />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
 
-@startuml
-
-title <font color="#007acc">Passo a Passo do Processo Após Solicitar um Uber</font>
-
-actor Usuario as U #FFA500
-participant AplicativoUber as App #FFA500
-participant ServidorUber as Servidor #FFA500
-participant Motorista as M #FFA500
-participant Carro as C #FFA500
-
-U -> App: <font color="#FFA500">Solicitar Uber</font>
-App -> Servidor: <font color="#FFA500">Enviar solicitação</font>
-Servidor -> M: <font color="#FFA500">Enviar solicitação</font>
-M -> C: <font color="#FFA500">Aceitar corrida</font>
-C --> M: <font color="#FFA500">Ir para o local de embarque</font>
-U --> App: <font color="#FFA500">Acompanhar Motorista</font>
-App -> Servidor: <font color="#FFA500">Obter localização do motorista</font>
-Servidor --> M: <font color="#FFA500">Compartilhar localização</font>
-M --> C: <font color="#FFA500">Compartilhar localização</font>
-C --> M: <font color="#FFA500">Chegar ao local de embarque</font>
-U --> App: <font color="#FFA500">Iniciar Corrida</font>
-App -> Servidor: <font color="#FFA500">Iniciar corrida</font>
-Servidor --> M: <font color="#FFA500">Iniciar corrida</font>
-M --> C: <font color="#FFA500">Iniciar corrida</font>
-C --> M: <font color="#FFA500">Levar o usuário ao destino</font>
-U --> App: <font color="#FFA500">Finalizar Corrida</font>
-App -> Servidor: <font color="#FFA500">Finalizar corrida</font>
-Servidor --> M: <font color="#FFA500">Finalizar corrida</font>
-M --> C: <font color="#FFA500">Finalizar corrida</font>
-C --> M: <font color="#FFA500">Cobrar usuário</font>
-U --> App: <font color="#FFA500">Avaliar Corrida</font>
-App -> Servidor: <font color="#FFA500">Enviar avaliação</font>
-Servidor --> M: <font color="#FFA500">Receber avaliação</font>
-M --> C: <font color="#FFA500">Ver avaliação</font>
-@enduml
               <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
-SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP e Sistema de compra de lanche-scl:
-O sistema inicia quando o cliente se aproxima do balcão e solicita um lanche que consta no cardápio. O caixa informa o valor. O cliente paga ao caixa o valor correspondente e aguarda a entrega.  O caixa envia o pedido à cozinha que prepara o lanche e posteriormente entrega ao cliente chamando pelo seu nome. 
-            </td>
-        </tr>
-
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/usecase.png?raw=true align=middle>
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-              @startuml <br>
-                   !theme cloudscape-design <br>
-                   top to bottom direction <br>
-                   !define BACKGROUND_COLOR white <br>
-                   skinparam backgroundColor BACKGROUND_COLOR <br>
-                   actor Atendente as Atend <br>
-                   actor Caixa as Caixa <br>
-                   actor Cliente as Cli <br>
-                   actor Cozinheiro as Cozin <br>
-                   Atend <|-- Caixa #orange;line:orange;line.bold;text:orange <br>
-                   rectangle "SISTEMA DE COMPRA DE MATERIA PRIMA - SCMP" as Sistema #white;line:black;line.bold;text:black; { <br>
-                       usecase "Atender Cliente" as At      <br>
-                       usecase "Consultar Cardápio" as Card    <br>
-                       usecase "Solicitar Lanche" as Sol      <br>
-                       usecase "Aguardar Entrega" as Ag     <br>
-                       usecase "Enviar Pedido\n à Cozinha" as Env  <br>
-                       usecase "Preparar Lanche" as Prep       <br>
-                      usecase "Entregar Lanche" as Ent      <br>
-                   } <br>
-                   Cli  -right-  Sol                             #blue;line:blue;line.bold;text:blue <br>
-                   Cli -right- Card                              #blue;line:blue;line.bold;text:blue <br> 
-                   Cli  -right- Pag                              #blue;line:blue;line.bold;text:blue <br>
-                   Cli  -right-  Ent                             #blue;line:blue;line.bold;text:blue <br>
-                   Cli  -right- Ag                               #blue;line:blue;line.bold;text:blue <br>
-                   (At) <|-- (Ent)                               #orange;line:orange;line.bold;text:orange <br> 
-                   Atend -- At                                   #blue;line:blue;line.bold;text:blue <br>
-                   Caixa -- Pag                                  #blue;line:blue;line.bold;text:blue <br>
-                   Caixa -- Env                                  #blue;line:blue;line.bold;text:blue <br>
-                   Cozin -left- Prep                             #blue;line:blue;line.bold;text:blue <br>
-                   Cozin -left- Ent                              #blue;line:blue;line.bold;text:blue <br>
-                   Env ..> Pag                                   #red;line:red;text:red : <<include>> <br>
-                   Prep ..> Env                                  #red;line:red;text:red : <<include>> <br>
-                   Ent ..> Prep                                  #red;line:red;text:red : <<include>> <br>
-                   Card ..> Sol                                  #red;line:red;text:red : <<extend>> <br>
-              @enduml <br>
-          </td>
-    </tr>
-  </tbody>
-</table>
-
-
 
 ### 2.2.2	Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
-```diff
-- Expansão de Casos de Uso, Atividades e Contratos:
-o	Pré-condições para a realização do caso de uso;
-o	Fluxo principal do caso de uso (sucesso), descrito na forma de uma sequência de passos;
-o	Fluxos alternativos do caso de uso;
-o	Descrições mais formais, como diagramas de estado ou de atividade, se a complexidade do caso de uso exigir;
-o	Observações.
-```
+
 ### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
 
  
