@@ -1,18 +1,11 @@
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 # ESCOLA POLITÉCNICA
-
 # Título: "Sistema Uber - SM"
-
 ## Equipe (engenheiro e desenvolvedores)
-
 **Vinicius Caneppelle**
-
 ## Chapecó, 05 de Outubro de 2023
-
 # Introdução
-
 ## 1.1 Resumo do Projeto (Descrição textual)
-
 (O sistema inovador da Uber revolucionou a indústria de transporte ao criar uma
 plataforma de compartilhamento de carros baseada em tecnologia. Por meio de seu
 aplicativo intuitivo, passageiros podem solicitar carros com apenas alguns toques na tela de
