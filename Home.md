@@ -4,9 +4,9 @@
 
 # Título: "Sistema Uber - SM"
 
-## Equipe (Vinicius Caneppelle)
+## Equipe (engenheiro e desenvolvedores)
 
-
+Vinicius Caneppelle
 
 
 Chapecó, 05 de Outubro de 2023
