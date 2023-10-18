@@ -6,7 +6,7 @@
 
 ## Equipe (engenheiro e desenvolvedores)
 
-Vinicius Caneppelle
+**Vinicius Caneppelle**
 
 
 Chapecó, 05 de Outubro de 2023
