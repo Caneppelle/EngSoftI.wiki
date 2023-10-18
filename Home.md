@@ -53,3 +53,11 @@ O sistema Uber revolucionou a forma como vemos o transporte urbano, proporcionan
 ## 1.5 Perspectiva do produto
 
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+
+### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+?
+## 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 ... No geral, o que o sistema deve fazer?)
+
+# 2 Requisitos específicos
+
+## 2.1 Diagrama de Casos de Uso (Modelo UML de Casos de Uso)
