@@ -8,8 +8,8 @@
 
 **Vinicius Caneppelle**
 
-
 ## Chapecó, 05 de Outubro de 2023
+
 Introdução
 1.1 Resumo do Projeto (O sistema inovador da Uber revolucionou a indústria de transporte ao criar uma
 plataforma de compartilhamento de carros baseada em tecnologia. Por meio de seu
