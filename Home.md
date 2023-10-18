@@ -16,7 +16,9 @@
 
 ## 1.1 Resumo do Projeto (Descrição textual)
 
-` - Descreve-se aqui o sistema a ser desenvolvido`
+\```diff
+- Descreve-se aqui o sistema a ser desenvolvido
+\```
 
 **1.1.1 Descrição textual.**
 
@@ -47,3 +49,9 @@ O sistema Uber revolucionou a forma como vemos o transporte urbano, proporcionan
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de sofware)
 
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+
+## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
+
+## 1.5 Perspectiva do produto
+
+### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
