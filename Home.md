@@ -167,20 +167,17 @@ Número de ordem	Requisito	Detalhes
 ```diff
 - Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
 ```
-
-<tbody style="width: 50%%; border: 2px solid black;">
+<tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td>
              <img
-               src= https://1drv.ms/i/s!AiUpAYBSLlMYlw_HgBVhzeHx_6mr?e=8ztRnD.png align=right
-             width="100"
-             height="100" />
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+             />
             </td>
         </tr>
         <tr>
   </tbody> 
 
-              <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
 
 ### 2.2.2	Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
