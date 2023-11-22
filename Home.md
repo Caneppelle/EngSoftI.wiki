@@ -167,6 +167,7 @@ Número de ordem	Requisito	Detalhes
 ```diff
 - Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
 ```
+
 <tbody style="width: 50%%; border: 2px solid black;">
         <tr>
             <td>
