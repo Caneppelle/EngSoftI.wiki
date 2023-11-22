@@ -117,9 +117,21 @@ Dispositivos de Pagamento:
 
 
 ## 1.3	Plataforma de operação (O equipamento do cliente/usuário do sistema)
-```diff
-- Descreve-se aqui uma primeira visão das tecnologias para operacionalização do sistema aos usuários.
-```
+
+iOS:
+
+* A Uber oferece um aplicativo dedicado para dispositivos iOS, como iPhones e iPads.
+* Desenvolvido em linguagens como Swift e Objective-C.
+
+Android:
+
+* A Uber também disponibiliza um aplicativo para dispositivos Android.
+* Desenvolvido principalmente em Java e Kotlin.
+
+Web:
+
+* A Uber tem uma versão web de seu aplicativo que permite que os usuários solicitem serviços através de navegadores de internet em seus computadores.
+* Desenvolvida usando tecnologias web, como HTML, CSS e JavaScript, muitas vezes com frameworks como React.
 
 
 ## 1.4	Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
@@ -130,24 +142,101 @@ Dispositivos de Pagamento:
 ## 1.5	Perspectiva do produto
 
 ### 1.5.1	Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
-```diff
-- Identificam-se aqui os modos requeridos de operação, tais como: Back-End-Front-End, Móvel, Stand-Alone, ...
-```
+
+Aplicativos Móveis:
+
+* Passageiros acessam o sistema por meio do aplicativo móvel da Uber, disponível para iOS e Android.
+* Motoristas também usam um aplicativo específico para receber solicitações, navegar, e gerenciar viagens.
+
+Aplicação Web:
+
+* Além dos aplicativos móveis, a Uber oferece uma versão web para permitir que os usuários solicitem viagens e gerenciem suas contas através de navegadores de internet em seus computadores.
+
+APIs (Interfaces de Programação de Aplicações):
+
+* A Uber fornece APIs que permitem integração de terceiros, como aplicativos de terceiros e parceiros de negócios, facilitando a colaboração com outros serviços e sistemas.
+
+Sistema de Backend:
+
+* Um sistema distribuído de backend gerencia as operações centrais, incluindo a correspondência de motoristas e passageiros, cálculo de rotas, processamento de transações, e muito mais.
+* Usa tecnologias como Node.js, Java, Python, e outros.
+
+Banco de Dados:
+
+* Armazenamento de dados é fundamental. A Uber utiliza diversos bancos de dados, incluindo Cassandra para dados distribuídos em larga escala, MySQL e PostgreSQL para dados relacionais, e Redis para armazenamento em cache.
+
+Sistema de Pagamento:
+
+* Integração com sistemas de pagamento para facilitar transações entre passageiros, motoristas e a Uber.
+* Requer segurança robusta devido à natureza sensível das transações financeiras.
+
+Sistema de Mensagens em Tempo Real:
+
+* Utiliza sistemas como Apache Kafka para processamento de mensagens em tempo real, permitindo uma comunicação eficiente entre os diversos componentes distribuídos.
+
+Serviços em Nuvem:
+
+* Pode fazer uso extensivo de serviços em nuvem, como AWS (Amazon Web Services) ou Azure, para escalabilidade, flexibilidade e gerenciamento de recursos.
+
+Sistema de Geolocalização:
+
+* A geolocalização desempenha um papel crucial na operação da Uber para rastrear a localização de motoristas e passageiros, otimizar rotas e fornecer estimativas precisas de tempo de chegada.
+
+Machine Learning e Inteligência Artificial:
+
+* Algoritmos de machine learning são usados para aprimorar a correspondência entre motoristas e passageiros, prever a demanda e otimizar rotas.
 
 
 ### 1.5.2	Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
 ```diff
 - Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
 ```
-Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
-
-Número de ordem	Requisito	Detalhes
-1	Configuração de ticket de venda e da Nota Fiscal Eletrônica	Configuração dos campos de formulário com interface responsiva.
 
 ## 1.6	Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
-```diff
-- Identificam-se aqui as principais funções que o produto desempenhará, descrevendo de forma sintética o objetivo de cada uma.
-```
+
+Conectar Usuários:
+
+* Facilitar a conexão entre passageiros e motoristas.
+
+Solicitar e Gerenciar Viagens:
+
+* Permitir que os passageiros solicitem viagens e forneçam informações sobre destino e preferências.
+
+Corresponder Motoristas e Passageiros:
+
+* Utilizar algoritmos para corresponder automaticamente motoristas disponíveis com passageiros com base em diversos critérios.
+
+Navegação e Roteamento:
+
+* Oferecer rotas otimizadas para motoristas e orientações passo a passo para chegar ao destino.
+
+Pagamento Eletrônico:
+
+* Possibilitar pagamentos eletrônicos sem dinheiro em espécie, com processamento automático.
+
+Avaliação e Feedback:
+
+* Permitir que passageiros e motoristas avaliem e forneçam feedback uns aos outros após cada viagem.
+
+Segurança e Transparência:
+
+* Implementar recursos de segurança, como rastreamento em tempo real, compartilhamento de viagem, e verificações de antecedentes.
+
+Oferecer Diferentes Serviços:
+
+* Disponibilizar opções de serviços diversificados, como transporte de passageiros, entrega de alimentos (UberEATS), transporte de carga (Uber Freight), entre outros.
+
+Suporte ao Cliente:
+
+* Oferecer suporte ao cliente para lidar com consultas, problemas e feedback.
+
+Integração com Parceiros:
+
+* Disponibilizar APIs para integração com aplicativos de terceiros e parcerias estratégicas.
+
+Inovação Tecnológica:
+
+* Buscar constantemente inovações tecnológicas para melhorar a experiência do usuário e explorar novas oportunidades de negócios, como veículos autônomos e entrega por drones
  
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
@@ -216,9 +305,7 @@ Número de ordem	Requisito	Detalhes
 ## 2.2	Requisitos funcionais
 
 ### 2.2.1	Diagramas de casos de uso (Modelo UML de Casos de Uso)
-```diff
-- Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
-```
+
 <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td>
@@ -247,9 +334,39 @@ Número de ordem	Requisito	Detalhes
 ## 2.3	Requisitos não-funcionais
 
 ### 2.3.1	Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou impressão de relatórios)
-```diff
-- Requisitos de desempenho devem ser especificados de forma quantitativa e mensurável.
-```
+
+Tempo de Resposta:
+
+* Interfaces de Aplicativo: Um tempo de resposta rápido é crucial para proporcionar uma experiência do usuário fluida. Por exemplo, a resposta a solicitações de viagem, a exibição de informações do motorista e a atualização em tempo real do status da viagem devem ser quase instantâneas.
+* APIs: As APIs utilizadas para integrações devem ter tempos de resposta rápidos para garantir uma comunicação eficiente entre sistemas.
+
+Tempo de Carregamento de Página/Web:
+
+* Para a versão web da Uber, o tempo de carregamento das páginas é importante para garantir uma experiência rápida e eficiente para os usuários.
+
+Latência de Processamento:
+
+* A latência entre a solicitação de uma viagem e a correspondência com um motorista, bem como a latência durante a navegação e o roteamento, deve ser mantida em níveis mínimos para garantir eficiência operacional.
+
+Disponibilidade do Sistema:
+
+* O sistema deve ter alta disponibilidade para garantir que os usuários possam acessar e utilizar os serviços da Uber a qualquer momento.
+
+Escalabilidade:
+
+* O sistema deve ser escalável para lidar com variações na demanda, garantindo que a plataforma possa suportar picos de tráfego sem degradação significativa no desempenho.
+
+Velocidade de Processamento de Transações Financeiras:
+
+* Para serviços de pagamento, como transações de passageiros e pagamento a motoristas, a velocidade de processamento é crítica para uma experiência de pagamento eficiente e segura.
+
+Taxa de Erros:
+
+* A taxa de erros deve ser mantida em níveis baixos para garantir a confiabilidade e a consistência do sistema.
+
+Largura de Banda:
+
+* Para garantir uma comunicação eficiente entre os aplicativos móveis, a largura de banda necessária deve ser otimizada. Isso é especialmente importante em regiões com acesso à internet limitado.
 
 ### 2.3.2	Requisitos de dados persistentes (Sistemas de gerenciamento de banco de dados e modelo de persistência)
 ```diff
