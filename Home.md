@@ -28,8 +28,6 @@
 
 ## 1.1 Resumo do Projeto (Descrição textual)
 
-`- Descreve-se aqui o sistema a ser desenvolvido`
-
 **1.1.1 Descrição textual.**
 
 SISTEMA UBER - SU: Após fazer o pedido no aplicativo, um motorista é designado para buscá-lo no local especificado. Você recebe informações sobre o motorista e pode acompanhar sua chegada em tempo real no mapa. A corrida inicia quando você entra no carro e segue a rota planejada pelo aplicativo. Ao final, o pagamento é feito automaticamente através do aplicativo, e você pode avaliar o motorista. Recebe um recibo digital e, se necessário, pode entrar em contato com o suporte da Uber. Todas as informações sobre suas corridas anteriores são armazenadas no aplicativo para referência futura.
@@ -57,11 +55,65 @@ Além disso, os usuários têm a capacidade de entrar em contato com o suporte d
 O sistema Uber revolucionou a forma como vemos o transporte urbano, proporcionando uma alternativa conveniente e acessível aos métodos tradicionais de locomoção. Com sua combinação de tecnologia, flexibilidade e variedade de serviços, o Uber se estabeleceu como uma parte essencial da vida moderna em muitas cidades ao redor do mundo.
 
 ## 1.2	Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
-```diff
-- Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software.
-```
+
+Linguagens de Programação:
+
+* Java e Kotlin: Usados para o desenvolvimento do aplicativo Android.
+* Swift e Objective-C: Utilizados para o desenvolvimento do aplicativo iOS.
+* Node.js e Python: Amplamente utilizados no backend para diferentes serviços.
+
+Frameworks e Bibliotecas:
+
+* Node.js (Express): Utilizado no backend para muitos serviços.
+* React (React Native): Framework usado para desenvolver a versão web do aplicativo e a versão mobile para Android e iOS.
+* Angular.js e Backbone.js: Também foram usados em versões mais antigas do aplicativo.
+
+Armazenamento de Dados:
+
+* Cassandra: Banco de dados NoSQL distribuído usado para armazenar dados em grande escala.
+* Redis: Usado para armazenamento em cache.
+* MySQL e PostgreSQL: Utilizados para dados relacionais.
+
+Infraestrutura:
+
+* Docker: Para empacotamento de aplicativos em contêineres.
+* Kubernetes: Para orquestração de contêineres e gerenciamento de escalabilidade.
+* Apache Kafka: Para processamento de streaming.
+
+Ferramentas e Serviços:
+
+* Git: Para controle de versão.
+* Jenkins: Para integração contínua e entrega contínua (CI/CD).
+* Selenium: Para automação de testes.
 
 **Hardware necessário:**
+
+Centros de Dados e Servidores:
+
+* A Uber pode usar centros de dados próprios ou serviços de nuvem, como Amazon Web Services (AWS) e/ou Microsoft Azure.
+* Servidores poderosos e escaláveis para hospedar serviços de backend, banco de dados e outros componentes críticos.
+
+Rede:
+
+* Infraestrutura de rede robusta para garantir comunicação eficiente entre os diferentes componentes distribuídos.
+* Considerável largura de banda para lidar com a comunicação em tempo real entre motoristas, passageiros e servidores da Uber.
+
+Dispositivos Móveis:
+
+* Os motoristas usam smartphones que atendem a requisitos mínimos para executar os aplicativos da Uber.
+* Os passageiros também usam smartphones para acessar o aplicativo da Uber.
+
+Sensores e Dispositivos nos Veículos:
+
+* Para serviços como Uber Eats e Uber Freight, a Uber pode fazer uso de dispositivos adicionais nos veículos, como sensores de temperatura, GPS, etc.
+
+Segurança:
+
+* Medidas de segurança física e lógica em todos os níveis, incluindo data centers e comunicação entre os sistemas.
+
+Dispositivos de Pagamento:
+
+* Hardware seguro para processamento de transações financeiras e armazenamento de informações sensíveis, de acordo com padrões de segurança da indústria.
 
 
 ## 1.3	Plataforma de operação (O equipamento do cliente/usuário do sistema)
