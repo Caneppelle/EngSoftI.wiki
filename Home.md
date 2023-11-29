@@ -387,6 +387,17 @@ INCLUIR AQUI O MODELO DE BANCO DE DADOS
 ## 2.4	Objetos/Classes
 
 ### 2.4.1	Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
+}
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
 
 ### 2.4.2	DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
 
