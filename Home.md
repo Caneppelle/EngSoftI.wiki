@@ -317,16 +317,34 @@ Inovação Tecnológica:
 
 ### 2.2.2	Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
-### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
+### 2.2.2.1 Caso de Uso expandido "Cancelar Corrida":
 
- 
 
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
 
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
 
-```diff
-- ATENÇÃO: No exercício "TO" da semana da EFAPI é para desenvolver 3 expanções de Cados de Uso, ou seja, mais dois Casos de Usos expandidos do diagrama geral de Casos de Uso, Item 2.2.1. com seus respectivos diagramas de atividades.
-```
+## 2.2.2.3 Caso de uso expandido "Suporte ao Cliente":
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
 
 ## 2.3	Requisitos não-funcionais
 
