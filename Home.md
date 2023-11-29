@@ -320,13 +320,13 @@ Inovação Tecnológica:
 ### 2.2.2.1 Caso de Uso expandido "Cancelar Corrida":
 
 
-### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1:
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Cancelar Corrida, Item 2.2.2.1:
 
 <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Cancelar%20Corrida.jpg
              />
             </td>
         </tr>
