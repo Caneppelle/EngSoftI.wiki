@@ -339,7 +339,7 @@ Inovação Tecnológica:
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Suporte%20ao%20Cliente%5D.jpg
              />
             </td>
         </tr>
