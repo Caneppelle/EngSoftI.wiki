@@ -240,9 +240,6 @@ Inovação Tecnológica:
  
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-```diff
-- Descrevem-se aqui as principais características dos grupos de usuários esperados para o produto, tais como cargo ou função, permissão de acesso, frequência de uso, nível de instrução, proficiência no processo de negócio e proficiência em informática. 
-```
 
 ## Principais características dos grupos de usuários esperados:
 
