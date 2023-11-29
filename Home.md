@@ -387,7 +387,7 @@ INCLUIR AQUI O MODELO DE BANCO DE DADOS
 ## 2.4	Objetos/Classes
 
 ### 2.4.1	Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
-}
+
 <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td>
