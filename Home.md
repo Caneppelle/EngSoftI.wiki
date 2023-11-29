@@ -392,7 +392,7 @@ INCLUIR AQUI O MODELO DE BANCO DE DADOS
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20Uber.jpg
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Classes.png
              />
             </td>
         </tr>
