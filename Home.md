@@ -275,7 +275,7 @@ Funções Básicas do sistema:
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagram%20de%20Caso%20de%20Uso2.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
              />
             </td>
         </tr>
