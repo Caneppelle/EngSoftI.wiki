@@ -307,7 +307,7 @@ Funções Básicas do sistema:
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Suporte%20ao%20Cliente%5D.jpg
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Suporte%20ao%20Cliente2.png
              />
             </td>
         </tr>
