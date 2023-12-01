@@ -294,7 +294,7 @@ Funções Básicas do sistema:
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Cancelar%20Corrida.jpg
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Cancelar%20Corrida2.png
              />
             </td>
         </tr>
