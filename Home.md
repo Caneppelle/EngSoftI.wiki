@@ -193,51 +193,19 @@ Machine Learning e Inteligência Artificial:
 ```
 
 ## 1.6	Funções do produto (Funções básicas, R1.1 ..., R1.2 … No geral, o que o sistema deve fazer?)
+Funções Básicas do sistema:
 
-Conectar Usuários:
-
-* Facilitar a conexão entre passageiros e motoristas.
-
-Solicitar e Gerenciar Viagens:
-
-* Permitir que os passageiros solicitem viagens e forneçam informações sobre destino e preferências.
-
-Corresponder Motoristas e Passageiros:
-
-* Utilizar algoritmos para corresponder automaticamente motoristas disponíveis com passageiros com base em diversos critérios.
-
-Navegação e Roteamento:
-
-* Oferecer rotas otimizadas para motoristas e orientações passo a passo para chegar ao destino.
-
-Pagamento Eletrônico:
-
-* Possibilitar pagamentos eletrônicos sem dinheiro em espécie, com processamento automático.
-
-Avaliação e Feedback:
-
-* Permitir que passageiros e motoristas avaliem e forneçam feedback uns aos outros após cada viagem.
-
-Segurança e Transparência:
-
-* Implementar recursos de segurança, como rastreamento em tempo real, compartilhamento de viagem, e verificações de antecedentes.
-
-Oferecer Diferentes Serviços:
-
-* Disponibilizar opções de serviços diversificados, como transporte de passageiros, entrega de alimentos (UberEATS), transporte de carga (Uber Freight), entre outros.
-
-Suporte ao Cliente:
-
-* Oferecer suporte ao cliente para lidar com consultas, problemas e feedback.
-
-Integração com Parceiros:
-
-* Disponibilizar APIs para integração com aplicativos de terceiros e parcerias estratégicas.
-
-Inovação Tecnológica:
-
-* Buscar constantemente inovações tecnológicas para melhorar a experiência do usuário e explorar novas oportunidades de negócios, como veículos autônomos e entrega por drones
- 
+* R1.1 Facilitar a conexão entre passageiros e motoristas.
+* R1.2 Permitir que os passageiros solicitem viagens e forneçam informações sobre destino e preferências.
+* R1.3 Utilizar algoritmos para corresponder automaticamente motoristas disponíveis com passageiros com base em diversos critérios.
+* R1.4 Oferecer rotas otimizadas para motoristas e orientações passo a passo para chegar ao destino.
+* R1.5 Possibilitar pagamentos eletrônicos sem dinheiro em espécie, com processamento automático.
+* R1.6 Permitir que passageiros e motoristas avaliem e forneçam feedback uns aos outros após cada viagem.
+* R1.7 Implementar recursos de segurança, como rastreamento em tempo real, compartilhamento de viagem, e verificações de antecedentes.
+* R1.8 Disponibilizar opções de serviços diversificados, como transporte de passageiros, entrega de alimentos (UberEATS), transporte de carga (Uber Freight), entre outros.
+* R1.9 Oferecer suporte ao cliente para lidar com consultas, problemas e feedback.
+* R1.10 Disponibilizar APIs para integração com aplicativos de terceiros e parcerias estratégicas.
+* R1.11 Buscar constantemente inovações tecnológicas para melhorar a experiência do usuário e explorar novas oportunidades de negócios, como veículos autônomos e entrega por drones.
 
 ## 1.7	Características dos usuários (identificação da formação dos usuários para suas especialidades no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 
