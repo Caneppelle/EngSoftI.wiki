@@ -223,7 +223,7 @@ Funções Básicas do sistema:
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                Clientes:
+                Clientes
             </td>
             <td style="width: 25%; border: 2px solid black;">
                 Os usuários finais que acessam o sistema para fazer o pedido do Uber. Os clientes terão acesso a funcionalidades específicas do sistema, como visualizar a rota, escolher entre Uber X ou Uber Black, acompanhar a localização do motorista e fazer pagamentos. Os clientes podem usar o sistema com frequência variável, dependendo de sua preferência e necessidade de carrona. Podem variar em nível de instrução, desde usuários com nível básico, até usuários com nível de instrução mais elevado. Conhecimento básico sobre o processo de pedir um Uber, como selecionar a localização do destino e acompanhar a localização do motorista.
