@@ -237,9 +237,6 @@ Funções Básicas do sistema:
                 Os motoristas são responsáveis por receber os pedidos dos clientes e gerenciar o processo informação e deslocamente até o cliente. Os motoristas terão acesso a funcionalidades adicionais, como confirmar pedidos e atualizar o status dos pedidos. Os motoristas usarão o sistema de forma contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de trabalho. Nível de instrução médio ou equivalente.
             </td>
         </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-      </tr>
     </tbody>
 </table>
 
