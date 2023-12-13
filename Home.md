@@ -399,7 +399,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/1.PNG
              />
             </td>
         </tr>
@@ -410,7 +410,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/2.PNG
              />
             </td>
         </tr>
@@ -421,7 +421,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/3.PNG
              />
             </td>
         </tr>
@@ -432,7 +432,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/4.PNG
              />
             </td>
         </tr>
@@ -443,7 +443,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/5.PNG
              />
             </td>
         </tr>
@@ -454,7 +454,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/6.PNG
              />
             </td>
         </tr>
@@ -465,7 +465,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/7.PNG
              />
             </td>
         </tr>
@@ -476,7 +476,7 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
         <tr>
             <td>
              <img
-               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/8.PNG
              />
             </td>
         </tr>
