@@ -395,6 +395,97 @@ Atribuição de responsabilidades com GRASP (General Responsibility Assignment S
 ```diff
 - Com as tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
 ```
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+<tbody style="width: 25%; border: 2px solid black;">
+        <tr>
+            <td>
+             <img
+               src=https://github.com/Caneppelle/EngSoftI/blob/main/Diagrama%20de%20Caso%20de%20Uso3.png
+             />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
+
+
+
+
 
 ***
 
